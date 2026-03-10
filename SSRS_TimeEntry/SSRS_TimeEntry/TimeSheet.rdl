@@ -1,0 +1,661 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report MustUnderstand="df" xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner" xmlns:df="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition/defaultfontfamily">
+  <df:DefaultFontFamily>Segoe UI</df:DefaultFontFamily>
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="CRM">
+      <ConnectionProperties>
+        <DataProvider>MSCRMFETCH</DataProvider>
+        <ConnectString>https://hellox.crm3.dynamics.com/</ConnectString>
+      </ConnectionProperties>
+      <rd:SecurityType>DataBase</rd:SecurityType>
+      <rd:DataSourceID>9e41f3e3-371c-4d33-b328-1acb92e9f735</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="Invoice_DS">
+      <Query>
+        <DataSourceName>CRM</DataSourceName>
+        <QueryParameters>
+          <QueryParameter Name="CRM_hx_invoice">
+            <Value>=Parameters!CRM_hx_invoice.Value</Value>
+          </QueryParameter>
+        </QueryParameters>
+        <CommandText>&lt;fetch&gt;
+  &lt;entity name="hx_invoice" enableprefiltering="true"&gt;
+    &lt;attribute name="hx_clientid" /&gt;
+    &lt;attribute name="hx_invoicemonth" /&gt;
+    &lt;attribute name="hx_invoicenumber" /&gt;
+    &lt;attribute name="hx_totalhours" /&gt;
+    &lt;link-entity name="hx_timeentry" from="hx_invoiceid" to="hx_invoiceid" link-type="inner" alias="TimeEntry"&gt;
+      &lt;attribute name="hx_date" /&gt;
+      &lt;attribute name="hx_description" /&gt;
+      &lt;attribute name="hx_hours" /&gt;
+      &lt;order attribute="hx_date" /&gt;
+    &lt;/link-entity&gt;
+  &lt;/entity&gt;
+&lt;/fetch&gt;</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="hx_clientid">
+          <DataField>hx_clientid</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hx_clientidValue">
+          <DataField>hx_clientidValue</DataField>
+          <rd:TypeName>System.Guid</rd:TypeName>
+        </Field>
+        <Field Name="hx_clientidEntityName">
+          <DataField>hx_clientidEntityName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hx_invoicemonth">
+          <DataField>hx_invoicemonth</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hx_invoicenumber">
+          <DataField>hx_invoicenumber</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hx_totalhours">
+          <DataField>hx_totalhours</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hx_totalhoursValue">
+          <DataField>hx_totalhoursValue</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="TimeEntry_hx_date">
+          <DataField>TimeEntry_hx_date</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TimeEntry_hx_dateValue">
+          <DataField>TimeEntry_hx_dateValue</DataField>
+          <rd:TypeName>System.DateTime</rd:TypeName>
+        </Field>
+        <Field Name="TimeEntry_hx_description">
+          <DataField>TimeEntry_hx_description</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TimeEntry_hx_hours">
+          <DataField>TimeEntry_hx_hours</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TimeEntry_hx_hoursValue">
+          <DataField>TimeEntry_hx_hoursValue</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+      </Fields>
+    </DataSet>
+  </DataSets>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Tablix Name="Tablix1">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>1.13542in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>5.39625in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>0.81208in</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.30208in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox1">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Date</Value>
+                                  <Style>
+                                    <FontFamily>Arial</FontFamily>
+                                    <FontSize>12pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox3">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Description of Activities</Value>
+                                  <Style>
+                                    <FontSize>12pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox5">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Hours</Value>
+                                  <Style>
+                                    <FontFamily>Arial</FontFamily>
+                                    <FontSize>12pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox5</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.30208in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TimeEntry_hx_date">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TimeEntry_hx_date.Value</Value>
+                                  <Style>
+                                    <Format>MM/dd/yyyy</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>TimeEntry_hx_date</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TimeEntry_hx_description">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TimeEntry_hx_description.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>TimeEntry_hx_description</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TimeEntry_hx_hours">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TimeEntry_hx_hours.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>TimeEntry_hx_hours</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <KeepWithGroup>After</KeepWithGroup>
+                </TablixMember>
+                <TablixMember>
+                  <Group Name="Details" />
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>Invoice_DS</DataSetName>
+            <Top>1.38417in</Top>
+            <Height>0.60417in</Height>
+            <Width>7.34375in</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Tablix>
+          <Image Name="Image1">
+            <Source>Embedded</Source>
+            <Value>HelloX</Value>
+            <Sizing>FitProportional</Sizing>
+            <Height>0.93972in</Height>
+            <Width>1.13542in</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Image>
+          <Textbox Name="Textbox9">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>TIMESHEET</Value>
+                    <Style>
+                      <FontStyle>Normal</FontStyle>
+                      <FontFamily>Arial</FontFamily>
+                      <FontSize>18pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <TextDecoration>None</TextDecoration>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox9</rd:DefaultName>
+            <Top>0.11333in</Top>
+            <Left>5.72917in</Left>
+            <Height>0.33681in</Height>
+            <Width>1.61458in</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox10">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>#</Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=Fields!hx_invoicenumber.Value</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox10</rd:DefaultName>
+            <Top>0.47792in</Top>
+            <Left>5.86333in</Left>
+            <Height>0.25in</Height>
+            <Width>1.48042in</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox11">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>MONTH:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=Fields!hx_invoicemonth.Value</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Left</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox11</rd:DefaultName>
+            <Top>0.93972in</Top>
+            <Left>0.00306in</Left>
+            <Height>0.25in</Height>
+            <Width>1.88542in</Width>
+            <ZIndex>4</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox12">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>CONSULTANT:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value> Forrest Zhang</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox11</rd:DefaultName>
+            <Top>0.93972in</Top>
+            <Left>1.90236in</Left>
+            <Height>0.25in</Height>
+            <Width>3.30077in</Width>
+            <ZIndex>5</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox13">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>CLIENT:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=Fields!hx_clientid.Value</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox11</rd:DefaultName>
+            <Top>0.93972in</Top>
+            <Left>5.51041in</Left>
+            <Height>0.25in</Height>
+            <Width>1.83334in</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox14">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Total Hours: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=Fields!hx_totalhours.Value</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox14</rd:DefaultName>
+            <Top>2.2175in</Top>
+            <Left>0.13542in</Left>
+            <Height>0.25in</Height>
+            <Width>2.09375in</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+        </ReportItems>
+        <Height>2.66667in</Height>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+        </Style>
+      </Body>
+      <Width>7.34375in</Width>
+      <Page>
+        <LeftMargin>0.5in</LeftMargin>
+        <RightMargin>0.5in</RightMargin>
+        <TopMargin>0.5in</TopMargin>
+        <BottomMargin>0.5in</BottomMargin>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <ReportParameters>
+    <ReportParameter Name="CRM_hx_invoice">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>&lt;fetch version="1.0" output-format="xml-platform" mapping="logical" distinct="false"&gt;&lt;entity name="hx_invoice"&gt;&lt;all-attributes/&gt;&lt;/entity&gt;&lt;/fetch&gt;</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>CRM hx invoice</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <ReportParametersLayout>
+    <GridLayoutDefinition>
+      <NumberOfColumns>4</NumberOfColumns>
+      <NumberOfRows>2</NumberOfRows>
+      <CellDefinitions>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>CRM_hx_invoice</ParameterName>
+        </CellDefinition>
+      </CellDefinitions>
+    </GridLayoutDefinition>
+  </ReportParametersLayout>
+  <EmbeddedImages>
+    <EmbeddedImage Name="HelloX">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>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
+FsmjfFI0PjkY6N7XC4cxwLXNI8HAkfV4INOnWX4JvwHFJqMA+iS3nonnUOp3uNmX+VCbxEcw0O0zWUwuVqbn6baabeF/Gyy0zK+Dv48+jVbsFqX2grHGWjLjpHVbyQi+jW1DdWi+sgKsJLZDG66uWXKqCAgICAgICAgICAgICAgICAgIOk6WdJIaOnmqqh/Zw08T5ZX6aNYLkC5F3OGjRzNhzQaW+L3E2bGcSqcRmved/q4792GBtxDC3yazv+bnkclmVh33Vy4Lvx7FIaMZvR2nta2QaBlK0jMCdg+Y2iaN7OdtZRZbkMHw2OCOOGJgZHFGyNjALBjGDKxo8g0Af381tl2AQCgx/wCuLwHGNYVJ2TQa6jzVFGbaue0esgPzZmC1vlAHmg1I9mRpYgi4LTo5rhoWuB2cDoRyIIWG3LQ1r4nslie5kkb2vje3dkjHZo3g8i12o95Qbieq7xrZjuFQVegqGXgrGDdlTHo93/TMPWt5ZXBWGZXgBWkSgICAgICAgICAgICAgICAgIKHFBgl8JNxge1tPgkJIE7fS6wtvrEx1oIXW2a947U+JjA5lBhD0A4dVuK1ApsPp5KqVxFwwdyMX1dLKO5G0bm7swGzTZSVhtd6rnVzi6P0BiLmzVlQ4S1dQ0aOePiRRjlDDchnNxLidwBCV6mR+/y/iVpHMEAoOB8ZP3++26DWF1/uAn4NxD8JU8dqPEnEyADuwVo7zmXGgFR+UaNLyFwGyy1lio+Pb419veTpZrRcuPzQL3Qy2c/B38JqzDsOqqisY6E187JYad4s9kMcYjbI9vsulPeANjktcKwkstgqiUBAQEBAQEBAQEBAQEBAQEBBBCC1fE/q14LjFRFU4hRNqJoWdm1+eVhLM12sf2b2ZmjW172ufFB7Lof0Eo8PhbT0VNDSwj+bhYGA25uIGZ7vnPJPmg71g8kHKglAQQg6Dpl0Qpq6B9LVwR1FPKMskUgu13gdLODgdQ9pa5p1BCC3
+PQPqm4BhsonpcNhEzSS2SQvme2/yBI5zGnwOW/O6C8MTEHKgICAgICAgICAgICAgICAgICAgiyBZAsglAQEBBFkCyAglAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQf/2Q==</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>137ba67f-725e-407b-93ba-b4d41e77da4c</rd:ReportID>
+</Report>

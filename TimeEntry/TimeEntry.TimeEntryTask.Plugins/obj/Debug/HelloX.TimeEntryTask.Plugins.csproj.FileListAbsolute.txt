@@ -1,0 +1,67 @@
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\HelloX.TimeEntryTask.Plugins.dll.config
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\HelloX.TimeEntryTask.Plugins.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\HelloX.TimeEntryTask.Plugins.pdb
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Buffers.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Memory.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Http.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Primitives.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Json.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ValueTuple.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Xrm.Sdk.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Buffers.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Memory.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Http.pdb
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Primitives.pdb
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Json.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ValueTuple.xml
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.csproj.CoreCompileInputs.cache
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.csproj.CopyComplete
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.dll
+C:\Users\ForrestZhang\source\repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.pdb
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\HelloX.TimeEntryTask.Plugins.dll.config
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\HelloX.TimeEntryTask.Plugins.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\HelloX.TimeEntryTask.Plugins.pdb
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Buffers.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Memory.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Http.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Primitives.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Json.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ValueTuple.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\Microsoft.Xrm.Sdk.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Buffers.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Memory.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Http.pdb
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ServiceModel.Primitives.pdb
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Text.Json.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\bin\Debug\System.ValueTuple.xml
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.csproj.AssemblyReference.cache
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.csproj.CoreCompileInputs.cache
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.csproj.CopyComplete
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.dll
+C:\Users\ForrestZhang\HelloX\OneDrive - Hello Smart\Repos\TimeEntry\TimeEntry.TimeEntryTask.Plugins\obj\Debug\HelloX.TimeEntryTask.Plugins.pdb
